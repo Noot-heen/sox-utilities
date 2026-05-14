@@ -20,6 +20,7 @@ alias sox-player="/chemin/vers/le/fichier/sox-player.py"
 - Naviguez au terminal a coup de `cd` vers le fichier MP3 a convertir
 - `sox-player file.mp3` et vous utilisez le  GUI pour choisir oU mettre des cuts et ainsi generer le `cuts.txt`
 - `sox-cutter file.mp3` qui va generer les cuts desirEs
+- `sox-cutter --evaluate` ou `sox-cutter -e` dans un dossier avec `cuts.txt` pour savoir combien de secondes font chaque portion de cut sans enclancher les cuts
 
 # Format des cuts
 Creer un fichier nomme `cut.txt` et noter dans ce fichier les time stamps des *fins de portions* a cuter.
